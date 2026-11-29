@@ -14,7 +14,7 @@ Flutter integration for [hegeltest](https://pub.dev/packages/hegeltest) — prop
 
 ```yaml
 dev_dependencies:
-  hegeltest_flutter: ^0.10.0
+  hegeltest_flutter: ^0.11.0
   flutter_test:
     sdk: flutter
 ```
