@@ -14,7 +14,7 @@ Flutter integration for [hegeltest](https://pub.dev/packages/hegeltest) — prop
 
 ```yaml
 dev_dependencies:
-  hegeltest_flutter: ^0.11.0
+  hegeltest_flutter: ^0.12.0
   flutter_test:
     sdk: flutter
 ```
@@ -55,7 +55,7 @@ All generators from `package:hegeltest` are re-exported:
 - **Primitives**: `integers()`, `doubles()`, `booleans()`, `bigIntegers()`
 - **Text**: `text()`, `fromRegex()`, `emails()`, `urls()`, `uuids()`
 - **Collections**: `lists()`, `sets()`, `maps()`
-- **Combinators**: `oneOf()`, `oneOfWeighted()`, `frequency()`, `sampled()`, `sampledWeighted()`, `nullable()`, `tuples2/3/4()`
+- **Combinators**: `oneOf()`, `oneOfWeighted()`, `frequency()`, `sampled()`, `sampledWeighted()`, `nullable()`, `tuples2/3/4()`, `recursive()`, `deferred()`
 - **Temporal**: `dates()`, `times()`, `dateTimes()`, `durations()`
 - **Network**: `ipv4Addresses()`, `ipv6Addresses()`
 - **Bytes**: `bytes()`
