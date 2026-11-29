@@ -1,3 +1,8 @@
+## 0.11.0
+
+- **Engine Upgrade**: Bump `hegeltest` dependency to `^0.11.0`, bringing `libhegel 0.53.2` (faster mutation shrinking) and compound span labels (`hegel_label_combine`) across nested collections, combinators, and composed Flutter generators.
+- **Quality**: Remove package-wide `deprecated_member_use: ignore` from `analysis_options.yaml` in favor of line-level ignores on `package:flutter/material.dart` imports, minimize `material.dart` usage in `lib/src/` (`ThemeMode`, `MaterialApp`/`Material`/`ThemeData`), and update the `hegelFlutterWidgetTest` dartdoc snippet to `text()` and `package:flutter/widgets.dart`.
+
 ## 0.10.0
 
 - **Engine Upgrade**: Upgraded `hegeltest` dependency to `^0.10.0` (`libhegel 0.53.1` with `@Native` code assets), bringing `durations()`, `tc.note()`, `RunErrorKind`, `StateRule.weight`, `StateInvariant.alwaysCheck`, `StateMachine.stepCount`, and clean 2-arg `runStateMachine(tc, machine)`.
