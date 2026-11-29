@@ -1,3 +1,7 @@
+## 0.12.0
+
+- **New**: Bump `hegeltest` dependency to `^0.12.0`, bringing engine-guided `recursive()` and lazy `deferred()` generators (with depth/leaf limits, subtree-replacement shrinking, cycle detection, and retry rollback) to Flutter via `package:hegeltest_flutter/hegeltest_flutter.dart` and `package:hegeltest_flutter/generators.dart`.
+
 ## 0.11.0
 
 - **Engine Upgrade**: Bump `hegeltest` dependency to `^0.11.0`, bringing `libhegel 0.53.2` (faster mutation shrinking) and compound span labels (`hegel_label_combine`) across nested collections, combinators, and composed Flutter generators.
